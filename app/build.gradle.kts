@@ -10,8 +10,8 @@ android {
         applicationId = "com.service.icicibank"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 190
+        versionName = "1.9"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         externalNativeBuild {
@@ -55,10 +55,7 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib:1.8.22")
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22")
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22")
-
     implementation(libs.cardview)
-    implementation(libs.okhttp)
-
     implementation(libs.appcompat)
     implementation(libs.material)
     testImplementation(libs.junit)
